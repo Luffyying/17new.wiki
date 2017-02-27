@@ -1,4 +1,4 @@
-1. Start learning Vue
+> 1. Start learning Vue
 这里有一个很好的帮助了解Vue内部结构和原理的文章推荐：
 [vue的构造](http://jiongks.name/blog/vue-code-review/)
 
@@ -17,7 +17,7 @@ var app = new Vue({
 	a:'b'
 });`
 v-bind绑定的属性是变量。
-2. 
+2. > 
 `
 var app = new Vue({});
 Vue.component('t',{
