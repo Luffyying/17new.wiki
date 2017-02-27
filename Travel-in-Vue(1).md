@@ -17,7 +17,7 @@ var app = new Vue({
 	a:'b'
 });`
 v-bind绑定的属性是变量。
-2. > 
+> 2.  
 `
 var app = new Vue({});
 Vue.component('t',{
@@ -25,7 +25,7 @@ Vue.component('t',{
 	template:'<span>haha{{todo}}</span>'
 });`
 定义了一个全局组件，可<t></t>怎么样都不显示，原因就是应该先定义，再使用。
-3.
+> 3.
 在vue2.0中，循环结构中移除了$index,可以使用如下来代替：
 `<li v-for="(item ,index) in items">{{item}}--{{index}}</li>`
 其中item就是值，index对于数组即是索引，对于对象来说即是key。
