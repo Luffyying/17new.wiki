@@ -1,6 +1,8 @@
 Start learning Vue
 这里有一个很好的帮助了解Vue内部结构和原理的文章推荐：
 [vue的构造](http://jiongks.name/blog/vue-code-review/)
+***
+
 源码研读还是慢慢来吧，总结下今天学习的心得：
 （1）
 `<span v-bind:class="a">option</span>`
