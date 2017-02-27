@@ -6,7 +6,7 @@
 源码研读还是慢慢来吧，总结下今天学习的心得：
 > 
 `<span v-bind:class="a">option</span>`> 
-> 对于如上的代码，你的原意是添加一个类a，但是v-bind也不是小卒之辈，如果真将a定义为一个类，直接用就好了，事实上是这样的：> 
+> 对于如上的代码，你的原意是添加一个类a，但是v-bind也不是小卒之辈，如果真将a定义为一个类，直接用就好了，事实上是这样的：
 `<style>
 	.b{
 	background: pink;
@@ -25,8 +25,8 @@ Vue.component('t',{
 	props:['todo'],//add attribute
 	template:'<span>haha{{todo}}</span>'
 });`
-> 定义了一个全局组件，可<t></t>怎么样都不显示，原因就是应该先定义，再使用。> 
+> 定义了一个全局组件，可<t></t>怎么样都不显示，原因就是应该先定义，再使用。 
 > 
-在vue2.0中，循环结构中移除了$index,可以使用如下来代替：> 
+在vue2.0中，循环结构中移除了$index,可以使用如下来代替： 
 `<li v-for="(item ,index) in items">{{item}}--{{index}}</li>`
 其中item就是值，index对于数组即是索引，对于对象来说即是key。
