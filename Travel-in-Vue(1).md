@@ -30,3 +30,19 @@ Vue.component('t',{
 在vue2.0中，循环结构中移除了$index,可以使用如下来代替： 
 `<li v-for="(item ,index) in items">{{item}}--{{index}}</li>`
 其中item就是值，index对于数组即是索引，对于对象来说即是key。
+关于Vue组件：
+全局注册：
+> Vue.component('my-component', {
+  // 选项
+})
+实则本质上不需要全局注册，就是局部注册
+> var Child = {
+  template: '<div>A custom component!</div>'
+}
+new Vue({
+  // ...
+  components: {
+    // <my-component> 将只在父模板可用
+    'my-component': Child
+  }
+})
