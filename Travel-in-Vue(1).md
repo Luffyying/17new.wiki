@@ -1,10 +1,10 @@
-> 1. Start learning Vue
+ Start learning Vue
 这里有一个很好的帮助了解Vue内部结构和原理的文章推荐：
 [vue的构造](http://jiongks.name/blog/vue-code-review/)
 
 
 源码研读还是慢慢来吧，总结下今天学习的心得：
-1. 
+> 1. 
 `<span v-bind:class="a">option</span>`
 对于如上的代码，你的愿意是添加一个类a，但是v-bind也不是小卒之辈，如果真将a定义为一个类，直接用就好了，事实上是这样的：
 `<style>
